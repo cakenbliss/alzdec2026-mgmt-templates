@@ -4,7 +4,7 @@ on:
   workflow_call:
     inputs:
       root_module_folder_relative_path:
-        description: 'Root Module Folder Relative Path'
+        description: 'Root Module Folder Relative Path'7
         default: '.'
         type: string
       terraform_cli_version:
@@ -33,7 +33,7 @@ jobs:
           terraform \
           -chdir="${{inputs.root_module_folder_relative_path}}" \
           fmt \
-          -check
+          -check -recursive -diff
 
       - name: Terraform Init
         run: |
