@@ -4,7 +4,7 @@ on:
   workflow_call:
     inputs:
       root_module_folder_relative_path:
-        description: 'Root Module Folder Relative Path'7
+        description: 'Root Module Folder Relative Path'
         default: '.'
         type: string
       terraform_cli_version:
