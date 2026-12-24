@@ -33,7 +33,7 @@ jobs:
           terraform \
           -chdir="${{inputs.root_module_folder_relative_path}}" \
           fmt \
-          -check
+          -check -recursive -diff
 
       - name: Terraform Init
         run: |
